@@ -4,16 +4,7 @@ L'Upload Wizard è il flusso guidato per pubblicare una release su ShareIsland d
 
 ---
 
-## Modalità disponibili
-
-| Modalità | Descrizione |
-|---|---|
-| **Integrata** | Upload diretto al tracker via API + invio al client torrent (raccomandato) |
-| **UA (Upload Assistant)** | Genera i parametri per [Upload Assistant](https://github.com/HDVinnie/TrackersTools) e li copia negli appunti |
-
----
-
-## Flusso Modalità Integrata
+## Flusso
 
 ### Step 1 — Caricamento file
 
@@ -59,16 +50,6 @@ Puoi modificare il BBCode manualmente prima dell'upload.
 1. Clicca **Pubblica** per inviare la release al tracker via API
 2. In caso di successo, il torrent viene inviato automaticamente al client (se configurato)
 3. Viene mostrato il link alla release appena pubblicata
-
----
-
-## Modalità UA (Upload Assistant)
-
-In alternativa all'upload diretto:
-
-1. Seleziona modalità **UA** nel pannello
-2. SHRI-Tools compila tutti i parametri nel formato atteso da Upload Assistant
-3. Il comando viene copiato negli appunti — incollalo nel terminale
 
 ---
 

@@ -18,7 +18,7 @@ Clicca sull'icona **⚕ Health Check** nella barra degli strumenti (in alto a de
 | **BDInfo** | Presenza ed eseguibilità del binario | Percorso configurato (opzionale, solo Full Disc) |
 | **FFmpeg** | Presenza ed eseguibilità del binario | Percorso configurato (necessario per screenshot) |
 | **mkbrr / create-torrent** | Presenza ed eseguibilità del binario | Percorso configurato (necessario per creare `.torrent`) |
-| **Servizio upload screenshot** | Connessione e validità API Key (imgBB/PTScreens) | Configurato nelle [[Impostazioni]] |
+| **Servizio upload screenshot** | Connessione e validità API Key (imgBB/PTScreens) | Configurato nelle Impostazioni |
 
 ---
 
@@ -47,7 +47,7 @@ Clicca sull'icona **⚕ Health Check** nella barra degli strumenti (in alto a de
 
 **Sintomo:** FFmpeg → ❌  
 **Soluzione:**
-1. Scarica FFmpeg da [ffmpeg.org](https://ffmpeg.org/download.html)
+1. Scarica FFmpeg da [ffmpeg.org](https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-essentials.7z)
 2. Estrai e imposta il percorso di `ffmpeg.exe` nelle [[Impostazioni]]
 
 ### BDInfo non trovato

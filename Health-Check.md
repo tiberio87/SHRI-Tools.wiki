@@ -14,7 +14,7 @@ Clicca sull'icona **⚕ Health Check** nella barra degli strumenti (in alto a de
 
 | Voce | Cosa controlla | Requisito |
 |---|---|---|
-| **API ShareIsland** | Connessione e validità dell'API Key | API Key configurata nelle [[Impostazioni]] |
+| **API ShareIsland** | Connessione e validità dell'API Key | API Key configurata nelle Impostazioni |
 | **MediaInfo CLI** | Presenza ed eseguibilità del binario | Percorso configurato nelle [[Impostazioni]] |
 | **BDInfo** | Presenza ed eseguibilità del binario | Percorso configurato (opzionale, solo Full Disc) |
 | **FFmpeg** | Presenza ed eseguibilità del binario | Percorso configurato (necessario per screenshot) |

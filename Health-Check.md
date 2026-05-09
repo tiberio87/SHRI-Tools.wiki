@@ -15,7 +15,6 @@ Clicca sull'icona **⚕ Health Check** nella barra degli strumenti (in alto a de
 | Voce | Cosa controlla | Requisito |
 |---|---|---|
 | **API ShareIsland** | Connessione e validità dell'API Key | API Key configurata nelle Impostazioni |
-| **MediaInfo CLI** | Presenza ed eseguibilità del binario | Percorso configurato nelle [[Impostazioni]] |
 | **BDInfo** | Presenza ed eseguibilità del binario | Percorso configurato (opzionale, solo Full Disc) |
 | **FFmpeg** | Presenza ed eseguibilità del binario | Percorso configurato (necessario per screenshot) |
 | **mkbrr / create-torrent** | Presenza ed eseguibilità del binario | Percorso configurato (necessario per creare `.torrent`) |
@@ -43,13 +42,6 @@ Clicca sull'icona **⚕ Health Check** nella barra degli strumenti (in alto a de
 1. Vai su ShareIsland → Profilo → Impostazioni → API
 2. Rigenera la chiave se necessario
 3. Aggiorna il campo nelle [[Impostazioni]] di SHRI-Tools
-
-### MediaInfo non trovato
-
-**Sintomo:** MediaInfo CLI → ❌  
-**Soluzione:**
-1. Scarica MediaInfo CLI da [mediaarea.net](https://mediaarea.net/en/MediaInfo/Download)
-2. Imposta il percorso di `MediaInfo.exe` nelle [[Impostazioni]]
 
 ### FFmpeg non trovato
 

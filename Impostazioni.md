@@ -30,7 +30,6 @@ La prima cosa da configurare è la **cartella di lavoro** dove SHRI-Tools salva 
 
 | Campo | Strumento | Note |
 |---|---|---|
-| **MediaInfo CLI** | `mediainfo.exe` | Richiesto per analisi tracce audio/video |
 | **BDInfo** | `BDInfo.exe` | Richiesto per Full Disc Blu-ray |
 | **FFmpeg** | `ffmpeg.exe` | Richiesto per screenshot automatici |
 | **mkbrr** | `mkbrr.exe` | Opzionale — creazione file `.torrent` |

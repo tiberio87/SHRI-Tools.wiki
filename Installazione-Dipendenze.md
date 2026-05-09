@@ -2,14 +2,13 @@
 
 ## Prerequisiti
 
-> SHRI-Tools è un'app desktop **Electron**. Non richiede un browser, ma soltanto i seguenti strumenti esterni per le funzionalità avanzate.
+> SHRI-Tools è un'app desktop **Electron**. L'analisi MediaInfo è integrata nell'app tramite libreria WebAssembly — **non serve installare MediaInfo**. Sono richiesti solo i seguenti strumenti esterni per le funzionalità avanzate.
 
 | Strumento | Richiesto per | Download |
 |---|---|---|
-| **MediaInfo CLI** | Analisi tracce audio/video | [mediaarea.net](https://mediaarea.net/en/MediaInfo/Download) |
 | **BDInfo** | Analisi Full Disc Blu-ray | [BDInfo GitHub](https://github.com/zoff99/BDInfo) |
 | **FFmpeg** | Screenshot automatici | [ffmpeg.org](https://ffmpeg.org/download.html) |
-| **mkbrr** / **create-torrent** | Creazione file `.torrent` | vedi Impostazioni |
+| **mkbrr** | Creazione file `.torrent` (opzionale) | vedi [[Impostazioni]] |
 
 Nessun runtime aggiuntivo (Node.js, Python ecc.) è necessario per usare l'app distribuita.
 

@@ -49,7 +49,7 @@ La prima cosa da configurare è la **cartella di lavoro** dove SHRI-Tools salva 
 | **Servizio upload primario** | `imgBB` o `PTScreens` per l'upload automatico degli screenshot |
 | **Servizio upload fallback** | Servizio alternativo se il primario fallisce |
 | **API Key imgBB** | Necessaria se si usa imgBB ([ottieni qui](https://api.imgbb.com/)) |
-| **API Key PTScreens** | Necessaria se si usa PTScreens |
+| **API Key PTScreens** | Necessaria se si usa PTScreens ([ottieni qui](https://ptscreens.com/settings/api/)) |
 | **Numero screenshot** | Quanti screenshot generare per ogni file |
 
 ---

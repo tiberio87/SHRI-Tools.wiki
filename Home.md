@@ -40,4 +40,4 @@ File/Cartella
 
 ## Versione corrente
 
-**v2.2.0** — [Changelog completo nelle Releases](../../releases)
+**v2.2.0** — [Changelog completo nelle Releases](https://github.com/tiberio87/SHRI-Tools/releases/tag/v2.2.0)

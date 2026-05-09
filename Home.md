@@ -8,7 +8,7 @@ Benvenuto nella documentazione ufficiale di **SHRI-Tools**, l'applicazione deskt
 
 | Pagina | Descrizione |
 |---|---|
-| [[Installazione]] | Come scaricare e avviare l'applicazione |
+| [[Installazione-Dipendenze]] | Prerequisiti, dipendenze esterne e avvio dell'applicazione |
 | [[Impostazioni]] | Configurazione API key, percorsi e preferenze |
 | [[Rinomina]] | Rinomina file e cartelle secondo le rules del tracker |
 | [[Upload-Wizard]] | Workflow guidato upload: BBCode, torrent, screenshot |

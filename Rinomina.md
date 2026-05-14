@@ -88,3 +88,5 @@ Il nome finale in anteprima si aggiorna in tempo reale.
 | **File singolo** | Rinomina solo il file selezionato |
 | **Cartella (Season Pack)** | Rinomina la cartella e, opzionalmente, tutti gli episodi al suo interno |
 | **Full Disc** | Rinomina la cartella (struttura BDMV/CERTIFICATE) |
+
+> **Nota**: le spunte **Rinomina file** e **Rinomina cartella** non vengono attivate automaticamente al caricamento. L'utente deve abilitarle manualmente prima di procedere.

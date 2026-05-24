@@ -45,7 +45,7 @@ Puoi modificare il BBCode manualmente prima dell'upload.
 
 1. Clicca **Crea Torrent**
 2. L'app crea il file `.torrent` con l'announce URL configurato
-3. Il torrent viene salvato nella cartella output configurata nelle [[Impostazioni]]
+3. Il torrent viene salvato nella cartella output configurata nelle impostazioni
 
 ### Step 6 — Upload
 

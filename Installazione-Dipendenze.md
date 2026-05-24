@@ -16,7 +16,7 @@ Nessun runtime aggiuntivo (Node.js, Python ecc.) è necessario per usare l'app d
 
 ## Download
 
-Scarica l'ultima versione dalla pagina [Releases](../../releases):
+Scarica l'ultima versione dalla pagina [Releases](https://github.com/tiberio87/SHRI-Tools/releases):
 
 - **`SHRI-Tools-win32-x64-portable.exe`** — eseguibile Windows portabile (nessuna installazione richiesta)
 

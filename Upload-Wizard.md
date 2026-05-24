@@ -57,7 +57,7 @@ Puoi modificare il BBCode manualmente prima dell'upload.
 
 ## Note importanti
 
-- L'upload diretto richiede **API Key** configurata nelle [[Impostazioni]]
+- L'upload diretto richiede **API Key** configurata nelle impostazioni
 - Il **Dupe Check** richiede connessione al tracker
 - Per Full Disc Blu-ray è obbligatorio **BDInfo** per generare il Quick Summary
 - Per il campo MediaInfo nei Season Pack, viene usato il MediaInfo del primo episodio

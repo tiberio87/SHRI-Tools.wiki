@@ -28,6 +28,26 @@ Scarica l'ultima versione dalla pagina [Releases](../../releases):
 
 ---
 
+## Docker (Linux / NAS / server)
+
+L'immagine ufficiale è disponibile su **GitHub Container Registry** — nessun build locale necessario.
+
+```bash
+# Prima installazione
+docker compose pull && docker compose up -d
+```
+
+```bash
+# Aggiornamento a nuova versione
+docker compose pull && docker compose restart
+```
+
+L'immagine viene pubblicata automaticamente ad ogni release: `ghcr.io/tiberio87/shri-tools:latest`.
+
+Per la configurazione completa (volumi, porte VNC, PUID/PGID), consulta il `README.md` nel repository.
+
+---
+
 ## Per sviluppatori
 
 Clona il repository e avvia in modalità sviluppo:

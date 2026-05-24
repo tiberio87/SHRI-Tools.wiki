@@ -48,6 +48,22 @@ L'auto-detect analizza il nome esistente e i dati MediaInfo per estrarre:
 - Presenza di **codice servizio** (NF, HMAX, AMZN, CR…) **+ `WEB-DL` nel nome** → sempre **WEB-DL**, indipendentemente da MediaInfo
 - In assenza di codice servizio: si usa `Writing_Application` di MediaInfo (tool di encoding = WEBRip/Encode)
 
+### Popup disambiguazione formato
+
+Quando il formato non è determinabile con certezza (campo formato vuoto o rilevato come Encode su contenuto che potrebbe essere WEB-DL), appare un **popup** che chiede di scegliere manualmente:
+
+| Scelta | Quando usarla |
+|---|---|
+| **WEB-DL** | Sorgente da piattaforma streaming, nessuna ricodifica |
+| **WEBRip** | Sorgente streaming ma con ricodifica |
+| **Encode** | Ricodifica da Blu-ray, UHD o altra sorgente fisica |
+| **Remux** | Demux diretto da disco senza ricodifica |
+| **Full Disc** | ISO / struttura BDMV completa |
+
+Se si sceglie **Encode** e la sorgente non è rilevabile dal nome o da MediaInfo, compare un secondo popup per la sorgente (BluRay, UHD BluRay, WEBRip, DVD, HDTV).
+
+> Il popup non ricompare per lo stesso file finché non si ricarica un nuovo file o si preme Reset.
+
 ---
 
 ## Rules Check

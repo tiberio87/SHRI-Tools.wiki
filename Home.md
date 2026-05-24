@@ -40,4 +40,24 @@ File/Cartella
 
 ## Versione corrente
 
-**v3.1.0** — [Changelog completo nelle Releases](https://github.com/tiberio87/SHRI-Tools/releases)
+**v4.0.1** — [Changelog completo nelle Releases](https://github.com/tiberio87/SHRI-Tools/releases)
+
+### Novità v4.0.x
+- **Popup disambiguazione formato**: quando il formato non è rilevabile (o è ambiguo, es. NF/HMAX rilevato come Encode), appare una modal per scegliere tra WEB-DL, WEBRip, Encode, Remux, Full Disc. Se si sceglie Encode e la sorgente non è nota, viene chiesta anche la sorgente (BluRay, UHD BluRay, WEBRip, DVD, HDTV).
+- **Screenshot nominati con titolo + anno**: i file screenshot vengono salvati come `Titolo_Anno_01.png` invece del generico `shot_01.png`.
+- **Distribuzione Docker via GHCR**: l'immagine ufficiale è pubblicata automaticamente su `ghcr.io/tiberio87/shri-tools:latest` ad ogni release — nessun build locale necessario.
+
+### Novità v3.1.0
+- Rilevamento sorgente **BDrip** → mappato automaticamente come BluRay + Encode
+- **Popup scelta sorgente**: quando la sorgente non è determinabile (Encode senza token nel nome né in MediaInfo), appare una modal per selezionarla manualmente
+- **Fix GPU encode**: file con `x264`/`x265` nel nome ma senza firme encoder in MediaInfo non vengono più classificati come Remux
+- **Checkbox rinomina non più attive di default**: l'utente attiva manualmente le spunte Rinomina file / Rinomina cartella
+- **Formato senza valore predefinito**: il campo Formato parte vuoto invece di mostrare WEB-DL di default
+
+### Novità v3.0.0 – v3.0.1
+- **RE-PACK stagione TV**: popup dedicato al caricamento di una cartella stagione; genera automaticamente la nota RE-PACK nel BBCode con il nome della cartella
+- Fix nota tonemapping per release DV/HDR senza screenshot generati
+- Fix combinazione RE-PACK + Island + tonemapping nelle Release Notes BBCode
+
+### Novità v2.4.0
+- **Titolo Upload bidirezionale**: il titolo nella sezione Upload principale si aggiorna in sincronia con l'Upload Wizard (e viceversa)

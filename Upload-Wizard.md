@@ -30,6 +30,8 @@ Il **Dupe Check** viene eseguito automaticamente al cambio del titolo: se esiste
 3. Gli screenshot vengono caricati su imgBB o PTScreens
 4. I link vengono inseriti automaticamente nel BBCode
 
+I file screenshot vengono nominati automaticamente con il titolo e l'anno del contenuto (es. `Cast_Away_2000_01.png`). Se titolo/anno non sono disponibili, viene usato `shot_01.png` come fallback.
+
 ### Step 4 — BBCode Descrizione
 
 SHRI-Tools genera il **BBCode** completo per il campo descrizione del tracker:
